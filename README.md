@@ -10,7 +10,7 @@ A page item where users sign with a mouse, finger or pen, or type their name, an
 |---|---|
 | **Type** | Item plug-in |
 | **Internal name** | `COM.TECHREVX.SIGNATURE_PAD` |
-| **Version** | 1.0 |
+| **Version** | 1.1 |
 | **Requires** | Oracle APEX 26.2 or later |
 | **License** | MIT |
 
@@ -163,4 +163,4 @@ MIT, see [LICENSE](LICENSE). The included libraries keep their own licenses.
 
 ## More plug-ins
 
-Documentation, updates and more plug-ins for Oracle APEX by [TechRevX](https://www.techrevx.com).
+Documentation, updates, more plug-ins and UI kits for Oracle APEX by [Aamir Sohail](https://github.com/aamirkhanz).

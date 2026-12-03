@@ -1,4 +1,4 @@
--- Signature Pad item plug-in (TechRevX, www.techrevx.com)
+-- Signature Pad item plug-in (Aamir Sohail)
 -- The value is an image data URL (data:image/png|jpeg|svg+xml;base64,...). Other values are not shown.
 -- render: read only -> the image; otherwise a hidden input with the value, and techrevx.signaturePad.init
 --         (signature-pad.js) builds the pad around it.

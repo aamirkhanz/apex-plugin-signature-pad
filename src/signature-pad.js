@@ -1,5 +1,5 @@
 /*
- * Signature Pad item plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Signature Pad item plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.signaturePad.init( itemName, options, initFn ) is called by the render procedure. The item's value lives in
  * the hidden input #<itemName>; the pad is built in #<itemName>_sig around it. Drawing uses signature_pad (MIT).

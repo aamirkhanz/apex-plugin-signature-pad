@@ -1,4 +1,4 @@
-/* Signature Pad item plug-in (TechRevX, www.techrevx.com) */
+/* Signature Pad item plug-in (Aamir Sohail) */
 .tx-Sig {
   --tx-sig-line: var(--a-field-input-border-color, var(--ut-field-border-color, rgba(0, 0, 0, .18)));
   --tx-sig-text: var(--ut-component-text-default-color, #1f2333);
